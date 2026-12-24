@@ -3,6 +3,7 @@
 Open data: local contact times, length of totality, Sun altitude and azimuth for 73 cities in Europe, North Africa and the Middle East (44 of them inside the path of totality). Times are given in each country's official time on 2 August 2027.
 
 - Calculator, guides and maps of the six featured cities (English, French, Spanish): https://eclipsorama.com/en/guides/tools/open-data/
+- DOI: [10.5281/zenodo.25596906](https://doi.org/10.5281/zenodo.25596906) · Also on [Kaggle](https://www.kaggle.com/datasets/eclipsorama/solar-eclipse-of-2-august-2027-73-city-times)
 - License: [CC BY 4.0](LICENSE). Free to reuse, including commercially, with credit to Eclipsorama and a link to https://eclipsorama.com/.
 
 ## Files
@@ -48,4 +49,4 @@ Look at the Sun only through eclipse glasses that meet ISO 12312-2, during every
 
 ## How to cite
 
-Eclipsorama (2026). Total solar eclipse of 2 August 2027: local times for 73 cities. https://eclipsorama.com/en/guides/tools/open-data/
+Eclipsorama (2026). Total solar eclipse of 2 August 2027: local times for 73 cities (v1.0). Zenodo. https://doi.org/10.5281/zenodo.25596906
