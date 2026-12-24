@@ -1,0 +1,10 @@
+{
+  "title": "Total solar eclipse of 2 August 2027: local times for 73 cities",
+  "upload_type": "dataset",
+  "description": "Local contact times, length of totality, Sun altitude and azimuth for 73 cities in Europe, North Africa and the Middle East for the total solar eclipse of 2 August 2027, in each country's official time. Six cities computed from the JPL DE421 ephemeris, the others from the Besselian elements published by F. Espenak (NASA GSFC); checked against IGN (Spain) and IMCCE (France) tables, 6 seconds apart at most. Not an official publication. More: https://eclipsorama.com/en/guides/tools/open-data/",
+  "creators": [{"name": "Eclipsorama"}],
+  "license": "cc-by-4.0",
+  "keywords": ["solar eclipse", "total solar eclipse", "2 August 2027", "open data", "astronomy"],
+  "related_identifiers": [{"identifier": "https://eclipsorama.com/en/guides/tools/open-data/", "relation": "isDocumentedBy", "resource_type": "other"}],
+  "language": "eng"
+}
