@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Total solar eclipse of 2 August 2027: local times for 73 cities"
+type: dataset
+version: "1.0"
+date-released: "2026-12-24"
+license: CC-BY-4.0
+url: "https://eclipsorama.com/en/guides/tools/open-data/"
+authors:
+  - name: "Eclipsorama"
+    website: "https://eclipsorama.com/"
+keywords:
+  - solar eclipse
+  - 2 August 2027
+  - total solar eclipse
+  - open data
